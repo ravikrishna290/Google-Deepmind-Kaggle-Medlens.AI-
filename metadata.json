@@ -1,0 +1,7 @@
+{
+  "name": "MedLens.AI",
+  "description": "Your intelligent multimodal medical assistant. Analyze medical documents, identify pills, estimate nutrition, and understand your health better with AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
